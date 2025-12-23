@@ -1,0 +1,13 @@
+{
+  "name": "Provider Exemplo",
+  "version": "1.0.0",
+  "providers": [
+    {
+      "name": "Exemplo Search",
+      "type": "generic",
+      "baseUrl": "https://example.com",
+      "searchPath": "/search?q={query}",
+      "enabled": true
+    }
+  ]
+}
